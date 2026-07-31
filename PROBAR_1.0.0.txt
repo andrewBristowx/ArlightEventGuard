@@ -1,0 +1,14 @@
+PRUEBAS — ArlightEventGuard 1.0.0
+
+1. Instala el JAR solo en el servidor y arranca con una copia del mundo eventos.
+2. Usa /eventguard status y confirma las políticas eventos y bingo_*.
+3. En eventos, intenta colocar y usar un objeto de un mod no permitido.
+4. Confirma que vanilla, Curios y las GUIs técnicas siguen funcionando.
+5. Usa /eventguard allowhand eventos ITEMS sosteniendo un objeto del mod.
+6. Vuelve a probar el objeto y luego prueba entidades/bloques como categorías separadas.
+7. Confirma que un operador puede usar el bypass y un jugador normal no.
+8. Verifica que Survival y Recursos no reciben ninguna restricción.
+9. Para Bingo, comprueba EventGuardAPI.isAllowed(..., GENERATION) desde la integración.
+
+La categoría GENERATION requiere que el generador o módulo NeoForge consulte la API;
+los listeners Bukkit no pueden identificar de forma fiable el mod que colocó una estructura.

@@ -1,0 +1,48 @@
+# ArlightEventGuard 1.0.0
+# Las reglas se evalúan por namespace (modid) y categoría.
+# Categorías: BLOCKS, ITEMS, ENTITIES, INTERACTIONS, PROJECTILES, COMMANDS, GENERATION.
+
+logging:
+  blocked-actions: true
+  repeat-window-seconds: 5
+
+messages:
+  blocked: "&cEse contenido (&e%content%&c) no está permitido en este mundo."
+
+worlds:
+  eventos:
+    enabled: true
+    default: DENY
+    allow-vanilla: true
+    bypass-permission: arlighteventguard.bypass
+    ignored-mods:
+      - minecraft
+      - neoforge
+      - forge
+      - curios
+      - geckolib
+      - arlightcore
+      - arlightchat
+      - arlightcosmetics
+      - arlightcosmeticscurios
+    allow: {}
+    deny: {}
+
+  "bingo_*":
+    enabled: true
+    default: ALLOW
+    allow-vanilla: true
+    bypass-permission: arlighteventguard.bypass
+    ignored-mods:
+      - minecraft
+      - neoforge
+      - forge
+      - curios
+      - geckolib
+      - arlightcore
+      - arlightbingo
+      - arlightbosses
+    # En las arenas Bingo solo bloqueamos por defecto la generación externa.
+    deny:
+      "*": [GENERATION]
+    allow: {}

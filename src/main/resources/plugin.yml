@@ -1,0 +1,22 @@
+name: ArlightEventGuard
+version: '1.0.0'
+main: com.arlight.eventguard.EventGuardPlugin
+api-version: '1.21'
+author: Arlight
+description: Controla contenido de mods por mundo y protege arenas de eventos
+softdepend: [ArlightCore, ArlightBingo]
+
+commands:
+  eventguard:
+    aliases: [eguard]
+    description: Administra las políticas de contenido por mundo
+    usage: /eventguard <status|world|allow|deny|allowhand|reload>
+    permission: arlighteventguard.admin
+
+permissions:
+  arlighteventguard.admin:
+    description: Permite administrar ArlightEventGuard
+    default: op
+  arlighteventguard.bypass:
+    description: Omite las restricciones de contenido por mundo
+    default: op
